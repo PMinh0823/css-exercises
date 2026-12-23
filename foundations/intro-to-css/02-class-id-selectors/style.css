@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.cl{
+    background-color: lightpink;
+    font: 'Verdana' 'DejaVu Sans' 'sans-serif';
+}
+
+#real{
+    color: blue;
+    font-size: 36px;
+}
+
+.cl.cooler{
+    font-size: 24px;
+}
+
+#another{
+    background-color: lightgreen;
+    font-size: 24px;
+    font-weight: bold;
+}
